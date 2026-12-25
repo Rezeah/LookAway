@@ -1,2 +1,2 @@
-# screentime2
-remind you to look away from your phone
+# LookAway
+An App to remind you to look away from your phone
