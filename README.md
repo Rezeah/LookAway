@@ -1,2 +1,2 @@
 # screentime2
-ya gt
+remind you to look away from your phone
